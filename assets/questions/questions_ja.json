@@ -1,0 +1,2199 @@
+[
+  {
+    "id": "f001",
+    "text": "次のデートで一番したいことは？",
+    "mode": "future",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "m001",
+    "text": "相手の第一印象と今の印象は？",
+    "mode": "memories",
+    "category": "first",
+    "mood": "sweet"
+  },
+  {
+    "id": "t001",
+    "text": "相手の好きな仕草は？",
+    "mode": "together",
+    "category": "shy",
+    "mood": "thrill"
+  },
+  {
+    "id": "m002",
+    "text": "相手の意外だった一面は？",
+    "mode": "memories",
+    "category": "first",
+    "mood": "sweet"
+  },
+  {
+    "id": "t002",
+    "text": "相手と一緒に食べたいものは？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "f002",
+    "text": "次に一緒に見たい景色は？",
+    "mode": "future",
+    "category": "future",
+    "mood": "sweet"
+  },
+  {
+    "id": "t003",
+    "text": "おうちデートなら何をしたい？",
+    "mode": "together",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "t004",
+    "text": "次に会ったとき、最初に何をしたい？",
+    "mode": "together",
+    "category": "love",
+    "mood": "sweet"
+  },
+  {
+    "id": "f003",
+    "text": "いつか2人で旅行するならどこ？",
+    "mode": "future",
+    "category": "future",
+    "mood": "cozy"
+  },
+  {
+    "id": "t005",
+    "text": "今、相手に伝えたいことは？",
+    "mode": "together",
+    "category": "shy",
+    "mood": "thrill"
+  },
+  {
+    "id": "c001",
+    "text": "手をつなぐのとハグするの、どっちが好き？",
+    "mode": "choice",
+    "category": "love",
+    "mood": "sweet",
+    "choices": [
+      "手をつなぐ",
+      "ハグする"
+    ]
+  },
+  {
+    "id": "c002",
+    "text": "会いたいって言われるのと、大好きって言われるの、どっちが嬉しい？",
+    "mode": "choice",
+    "category": "love",
+    "mood": "thrill",
+    "choices": [
+      "会いたい",
+      "大好き"
+    ]
+  },
+  {
+    "id": "c003",
+    "text": "甘えるのと甘えられるの、どっちが好き？",
+    "mode": "choice",
+    "category": "comfort",
+    "mood": "sweet",
+    "choices": [
+      "甘える",
+      "甘えられる"
+    ]
+  },
+  {
+    "id": "m003",
+    "text": "相手に言われて一番嬉しかった言葉は？",
+    "mode": "memories",
+    "category": "love",
+    "mood": "sweet"
+  },
+  {
+    "id": "t006",
+    "text": "恋人にしてもらえると安心することは？",
+    "mode": "together",
+    "category": "comfort",
+    "mood": "sweet"
+  },
+  {
+    "id": "t007",
+    "text": "どんなときに相手に会いたくなる？",
+    "mode": "together",
+    "category": "love",
+    "mood": "sweet"
+  },
+  {
+    "id": "t008",
+    "text": "どんな愛情表現が一番嬉しい？",
+    "mode": "together",
+    "category": "love",
+    "mood": "sweet"
+  },
+  {
+    "id": "t009",
+    "text": "相手にどんなふうに甘えたい？",
+    "mode": "together",
+    "category": "comfort",
+    "mood": "thrill"
+  },
+  {
+    "id": "t010",
+    "text": "どんなときに相手のことを可愛いと思う？",
+    "mode": "together",
+    "category": "shy",
+    "mood": "thrill"
+  },
+  {
+    "id": "m004",
+    "text": "相手のどんなところに惹かれた？",
+    "mode": "memories",
+    "category": "moment",
+    "mood": "sweet"
+  },
+  {
+    "id": "m005",
+    "text": "初デートで一番印象に残っていることは？",
+    "mode": "memories",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "m006",
+    "text": "付き合う前、一番ドキドキした瞬間は？",
+    "mode": "memories",
+    "category": "moment",
+    "mood": "thrill"
+  },
+  {
+    "id": "m007",
+    "text": "初めて会ったとき、どんな人だと思った？",
+    "mode": "memories",
+    "category": "first",
+    "mood": "cozy"
+  },
+  {
+    "id": "m008",
+    "text": "相手のことを意識し始めたきっかけは？",
+    "mode": "memories",
+    "category": "moment",
+    "mood": "sweet"
+  },
+  {
+    "id": "m009",
+    "text": "付き合う前のLINEで印象に残っている言葉は？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "sweet"
+  },
+  {
+    "id": "m010",
+    "text": "初めて手をつないだとき、何を感じた？",
+    "mode": "memories",
+    "category": "moment",
+    "mood": "thrill"
+  },
+  {
+    "id": "m011",
+    "text": "初めて抱きしめたとき、どんな気持ちだった？",
+    "mode": "memories",
+    "category": "moment",
+    "mood": "thrill"
+  },
+  {
+    "id": "m012",
+    "text": "告白した日について覚えていることは？",
+    "mode": "memories",
+    "category": "moment",
+    "mood": "thrill"
+  },
+  {
+    "id": "m013",
+    "text": "付き合ってよかったなと思った瞬間は？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "sweet"
+  },
+  {
+    "id": "m014",
+    "text": "もう一度体験できるなら、どのデートを選ぶ？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "sweet"
+  },
+  {
+    "id": "t011",
+    "text": "疲れた日は励ましてほしい？ 甘えたい？ そっとしてほしい？",
+    "mode": "together",
+    "category": "comfort",
+    "mood": "cozy"
+  },
+  {
+    "id": "c004",
+    "text": "会えない日は電話したい？ LINEしたい？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "LINE",
+      "電話"
+    ]
+  },
+  {
+    "id": "t012",
+    "text": "お互いに大切にしたい時間や習慣は？",
+    "mode": "together",
+    "category": "beliefs",
+    "mood": "sweet"
+  },
+  {
+    "id": "t013",
+    "text": "落ち込んでいるときはどう接してほしい？",
+    "mode": "together",
+    "category": "comfort",
+    "mood": "sweet"
+  },
+  {
+    "id": "t014",
+    "text": "忙しいとき、どんな言葉をかけてもらえると嬉しい？",
+    "mode": "together",
+    "category": "beliefs",
+    "mood": "sweet"
+  },
+  {
+    "id": "t015",
+    "text": "自分の時間と2人の時間をどう過ごしたい？",
+    "mode": "together",
+    "category": "beliefs",
+    "mood": "cozy"
+  },
+  {
+    "id": "t016",
+    "text": "相手に知っておいてほしい自分の一面は？",
+    "mode": "together",
+    "category": "shy",
+    "mood": "sweet"
+  },
+  {
+    "id": "t017",
+    "text": "どんなときに安心する？",
+    "mode": "together",
+    "category": "beliefs",
+    "mood": "cozy"
+  },
+  {
+    "id": "t018",
+    "text": "相手と一緒にいるとき、どんな時間が好き？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "sweet"
+  },
+  {
+    "id": "t019",
+    "text": "恋人同士で大切にしたいことは？",
+    "mode": "together",
+    "category": "beliefs",
+    "mood": "sweet"
+  },
+  {
+    "id": "f004",
+    "text": "一緒に行ってみたい場所は？",
+    "mode": "future",
+    "category": "future",
+    "mood": "cozy"
+  },
+  {
+    "id": "f005",
+    "text": "一緒に作ってみたい料理は？",
+    "mode": "future",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "f006",
+    "text": "一緒に見たい映画は？",
+    "mode": "future",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "f007",
+    "text": "クリスマスをどう過ごしたい？",
+    "mode": "future",
+    "category": "date",
+    "mood": "sweet"
+  },
+  {
+    "id": "f008",
+    "text": "春になったらどこに行きたい？",
+    "mode": "future",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "f009",
+    "text": "夏に一緒にしたいことは？",
+    "mode": "future",
+    "category": "future",
+    "mood": "cozy"
+  },
+  {
+    "id": "f010",
+    "text": "雨の日のデートなら何をしたい？",
+    "mode": "future",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "f011",
+    "text": "一緒に始めてみたい趣味は？",
+    "mode": "future",
+    "category": "future",
+    "mood": "cozy"
+  },
+  {
+    "id": "f012",
+    "text": "2人で作りたい思い出は？",
+    "mode": "future",
+    "category": "future",
+    "mood": "sweet"
+  },
+  {
+    "id": "f013",
+    "text": "何でもない休日を一緒に過ごすなら、何をしたい？",
+    "mode": "future",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "c005",
+    "text": "海／山、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "cozy",
+    "choices": [
+      "海",
+      "山"
+    ]
+  },
+  {
+    "id": "c006",
+    "text": "朝デート／夜デート、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "cozy",
+    "choices": [
+      "朝デート",
+      "夜デート"
+    ]
+  },
+  {
+    "id": "c007",
+    "text": "カフェ／レストラン、どっちが好き？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "カフェ",
+      "レストラン"
+    ]
+  },
+  {
+    "id": "c008",
+    "text": "ドライブ／お散歩、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "cozy",
+    "choices": [
+      "ドライブ",
+      "お散歩"
+    ]
+  },
+  {
+    "id": "c009",
+    "text": "映画館／水族館、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "cozy",
+    "choices": [
+      "映画館",
+      "水族館"
+    ]
+  },
+  {
+    "id": "c010",
+    "text": "遊園地／動物園、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "cozy",
+    "choices": [
+      "遊園地",
+      "動物園"
+    ]
+  },
+  {
+    "id": "c011",
+    "text": "イルミネーション／星空、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "sweet",
+    "choices": [
+      "イルミネーション",
+      "星空"
+    ]
+  },
+  {
+    "id": "c012",
+    "text": "朝日／夕日、どっちが好き？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "朝日",
+      "夕日"
+    ]
+  },
+  {
+    "id": "c013",
+    "text": "おうちデート／お出かけデート、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "cozy",
+    "choices": [
+      "おうちデート",
+      "お出かけデート"
+    ]
+  },
+  {
+    "id": "c014",
+    "text": "一緒に料理／一緒に映画鑑賞、どっちが好き？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "一緒に料理",
+      "一緒に映画鑑賞"
+    ]
+  },
+  {
+    "id": "c015",
+    "text": "計画的なデート／自由気ままなデート、どっちが好き？",
+    "mode": "choice",
+    "category": "beliefs",
+    "mood": "cozy",
+    "choices": [
+      "計画的なデート",
+      "自由気ままなデート"
+    ]
+  },
+  {
+    "id": "c016",
+    "text": "サプライズ／一緒に相談して決める、どっちが好き？",
+    "mode": "choice",
+    "category": "beliefs",
+    "mood": "sweet",
+    "choices": [
+      "サプライズ",
+      "一緒に相談して決める"
+    ]
+  },
+  {
+    "id": "c017",
+    "text": "言葉で愛情表現／行動で愛情表現、どっちが好き？",
+    "mode": "choice",
+    "category": "love",
+    "mood": "sweet",
+    "choices": [
+      "言葉で愛情表現",
+      "行動で愛情表現"
+    ]
+  },
+  {
+    "id": "t020",
+    "text": "最近、ちょっと得したなと思ったことは？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "t021",
+    "text": "今の気分を飲み物で表すと何？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "t022",
+    "text": "おにぎりにひとつだけ具を入れるなら？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "t023",
+    "text": "最近つい口ずさんでしまう曲は？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "t024",
+    "text": "朝起きて最初に楽しみにしていることは？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "t025",
+    "text": "何度見ても笑ってしまうものは？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "t026",
+    "text": "最近見つけた、小さな幸せは？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "t027",
+    "text": "パン屋さんに入ったらまず何を探す？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "t028",
+    "text": "半日だけ動物になれるなら何になる？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "t029",
+    "text": "今、机に飾りたいものは？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "t030",
+    "text": "自分をお菓子にたとえると何？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "t031",
+    "text": "雨の音を聞きながら何をするのが好き？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "t032",
+    "text": "相手におすすめしたい自分の定番おやつは？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "sweet"
+  },
+  {
+    "id": "t033",
+    "text": "ふたりでいるときについ使う言葉は？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "sweet"
+  },
+  {
+    "id": "t034",
+    "text": "お互いに似てきたなと思うところは？",
+    "mode": "together",
+    "category": "daily",
+    "mood": "sweet"
+  },
+  {
+    "id": "t035",
+    "text": "待ち合わせまで30分あったら何をする？",
+    "mode": "together",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "t036",
+    "text": "デートの帰りに寄り道するならどこ？",
+    "mode": "together",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "t037",
+    "text": "ふたりで街歩きするとき、何に目がいく？",
+    "mode": "together",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "t038",
+    "text": "相手に案内したい地元の名所は？",
+    "mode": "together",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "t039",
+    "text": "デート中のおやつにいくらでも食べられそうなものは？",
+    "mode": "together",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "t040",
+    "text": "デートの朝、何を考えながら支度する？",
+    "mode": "together",
+    "category": "date",
+    "mood": "sweet"
+  },
+  {
+    "id": "t041",
+    "text": "隣に座るなら右と左、どっちが落ち着く？",
+    "mode": "together",
+    "category": "date",
+    "mood": "sweet"
+  },
+  {
+    "id": "t042",
+    "text": "ふたりで聴きたい帰り道の一曲は？",
+    "mode": "together",
+    "category": "date",
+    "mood": "sweet"
+  },
+  {
+    "id": "t043",
+    "text": "デートの別れ際、どんな言葉をかけられたい？",
+    "mode": "together",
+    "category": "date",
+    "mood": "thrill"
+  },
+  {
+    "id": "t044",
+    "text": "ありがとうの代わりに贈りたい小さなものは？",
+    "mode": "together",
+    "category": "love",
+    "mood": "cozy"
+  },
+  {
+    "id": "t045",
+    "text": "相手を笑顔にしたいとき、どんなことをする？",
+    "mode": "together",
+    "category": "love",
+    "mood": "cozy"
+  },
+  {
+    "id": "t046",
+    "text": "何気ないやりとりの中で、優しさを感じるのはどんなとき？",
+    "mode": "together",
+    "category": "love",
+    "mood": "sweet"
+  },
+  {
+    "id": "t047",
+    "text": "相手の頑張りをどんなふうにねぎらいたい？",
+    "mode": "together",
+    "category": "love",
+    "mood": "sweet"
+  },
+  {
+    "id": "t048",
+    "text": "最近、相手にありがとうと思ったことは？",
+    "mode": "together",
+    "category": "love",
+    "mood": "sweet"
+  },
+  {
+    "id": "t049",
+    "text": "相手の声で聞くと元気が出る言葉は？",
+    "mode": "together",
+    "category": "love",
+    "mood": "sweet"
+  },
+  {
+    "id": "t050",
+    "text": "相手に気持ちを伝えるなら、どんな一言を添えたい？",
+    "mode": "together",
+    "category": "love",
+    "mood": "thrill"
+  },
+  {
+    "id": "t051",
+    "text": "好きな気持ちが思わず顔に出るのはどんなとき？",
+    "mode": "together",
+    "category": "love",
+    "mood": "thrill"
+  },
+  {
+    "id": "t052",
+    "text": "ひと息つきたいとき、差し入れてもらうなら何がいい？",
+    "mode": "together",
+    "category": "comfort",
+    "mood": "cozy"
+  },
+  {
+    "id": "t053",
+    "text": "のんびりしたい日の理想の居場所は？",
+    "mode": "together",
+    "category": "comfort",
+    "mood": "cozy"
+  },
+  {
+    "id": "t054",
+    "text": "ちょっとだけ頼ってもらえると嬉しいことは？",
+    "mode": "together",
+    "category": "comfort",
+    "mood": "sweet"
+  },
+  {
+    "id": "t055",
+    "text": "寂しいとき、どんな合図で知らせたい？",
+    "mode": "together",
+    "category": "comfort",
+    "mood": "sweet"
+  },
+  {
+    "id": "t056",
+    "text": "相手が疲れていたら、まず何をしてあげたい？",
+    "mode": "together",
+    "category": "comfort",
+    "mood": "sweet"
+  },
+  {
+    "id": "t057",
+    "text": "一日だけ思いきり甘やかされるなら、何をお願いする？",
+    "mode": "together",
+    "category": "comfort",
+    "mood": "thrill"
+  },
+  {
+    "id": "t058",
+    "text": "くっついて過ごすならどんな場所が心地いい？",
+    "mode": "together",
+    "category": "comfort",
+    "mood": "thrill"
+  },
+  {
+    "id": "t059",
+    "text": "ふたりが登場する映画にタイトルを付けるなら？",
+    "mode": "together",
+    "category": "memories",
+    "mood": "cozy"
+  },
+  {
+    "id": "t060",
+    "text": "相手と一緒に大笑いしたのはどんなこと？",
+    "mode": "together",
+    "category": "memories",
+    "mood": "cozy"
+  },
+  {
+    "id": "t061",
+    "text": "初めて会った頃の自分に一言伝えるなら？",
+    "mode": "together",
+    "category": "first",
+    "mood": "sweet"
+  },
+  {
+    "id": "t062",
+    "text": "初対面の頃から変わらない相手の魅力は？",
+    "mode": "together",
+    "category": "first",
+    "mood": "sweet"
+  },
+  {
+    "id": "t063",
+    "text": "待ち合わせで相手を見つけた瞬間、どんな気持ちになる？",
+    "mode": "together",
+    "category": "moment",
+    "mood": "sweet"
+  },
+  {
+    "id": "t064",
+    "text": "相手と目が合ったとき、ついどうしてしまう？",
+    "mode": "together",
+    "category": "moment",
+    "mood": "thrill"
+  },
+  {
+    "id": "t065",
+    "text": "今でも少し緊張するのはどんな瞬間？",
+    "mode": "together",
+    "category": "moment",
+    "mood": "thrill"
+  },
+  {
+    "id": "t066",
+    "text": "名前を呼ばれてドキッとするのはどんなとき？",
+    "mode": "together",
+    "category": "moment",
+    "mood": "thrill"
+  },
+  {
+    "id": "t067",
+    "text": "自分にとって、いい一日だったと思える条件は？",
+    "mode": "together",
+    "category": "beliefs",
+    "mood": "cozy"
+  },
+  {
+    "id": "t068",
+    "text": "大事なことを考えるときに行く場所は？",
+    "mode": "together",
+    "category": "beliefs",
+    "mood": "cozy"
+  },
+  {
+    "id": "t069",
+    "text": "小さい頃から大切にしているものは？",
+    "mode": "together",
+    "category": "beliefs",
+    "mood": "cozy"
+  },
+  {
+    "id": "t070",
+    "text": "予定のない夜、自分のために何をしたい？",
+    "mode": "together",
+    "category": "beliefs",
+    "mood": "cozy"
+  },
+  {
+    "id": "t071",
+    "text": "日々の楽しみにお金を使うなら何に使う？",
+    "mode": "together",
+    "category": "beliefs",
+    "mood": "cozy"
+  },
+  {
+    "id": "t072",
+    "text": "誰かのどんな振る舞いを見ると素敵だと思う？",
+    "mode": "together",
+    "category": "beliefs",
+    "mood": "cozy"
+  },
+  {
+    "id": "t073",
+    "text": "話を聞いてもらうとき、嬉しい相づちは？",
+    "mode": "together",
+    "category": "beliefs",
+    "mood": "sweet"
+  },
+  {
+    "id": "t074",
+    "text": "ふたりの意見が違うとき、どう決めるのが心地いい？",
+    "mode": "together",
+    "category": "beliefs",
+    "mood": "sweet"
+  },
+  {
+    "id": "t075",
+    "text": "お互いが気楽でいられる連絡のペースは？",
+    "mode": "together",
+    "category": "beliefs",
+    "mood": "sweet"
+  },
+  {
+    "id": "t076",
+    "text": "ふたりでお店を開くなら何屋さんにする？",
+    "mode": "together",
+    "category": "future",
+    "mood": "cozy"
+  },
+  {
+    "id": "t077",
+    "text": "一日だけふたりの自由時間が増えたら何曜日がいい？",
+    "mode": "together",
+    "category": "future",
+    "mood": "cozy"
+  },
+  {
+    "id": "t078",
+    "text": "ふたりのことを絵文字ひとつで表すなら？",
+    "mode": "together",
+    "category": "shy",
+    "mood": "sweet"
+  },
+  {
+    "id": "t079",
+    "text": "相手にこっそり自慢したい特技は？",
+    "mode": "together",
+    "category": "shy",
+    "mood": "sweet"
+  },
+  {
+    "id": "t080",
+    "text": "ふたりのときだけ使ってみたい呼び名は？",
+    "mode": "together",
+    "category": "shy",
+    "mood": "thrill"
+  },
+  {
+    "id": "t081",
+    "text": "相手に褒められて照れてしまうのはどんなところ？",
+    "mode": "together",
+    "category": "shy",
+    "mood": "thrill"
+  },
+  {
+    "id": "t082",
+    "text": "相手に向けてラブレターを書くなら、最初の一文は？",
+    "mode": "together",
+    "category": "shy",
+    "mood": "thrill"
+  },
+  {
+    "id": "t083",
+    "text": "心の中で相手を自慢したくなるのはどんなとき？",
+    "mode": "together",
+    "category": "shy",
+    "mood": "thrill"
+  },
+  {
+    "id": "c018",
+    "text": "コーヒー／紅茶、どっちが好き？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "コーヒー",
+      "紅茶"
+    ]
+  },
+  {
+    "id": "c019",
+    "text": "犬と日なたぼっこ／猫とお昼寝、どっちが好き？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "犬と日なたぼっこ",
+      "猫とお昼寝"
+    ]
+  },
+  {
+    "id": "c020",
+    "text": "朝ごはんはパン／朝ごはんはごはん、どっちが好き？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "朝ごはんはパン",
+      "朝ごはんはごはん"
+    ]
+  },
+  {
+    "id": "c021",
+    "text": "焼きたてのパン／焼きたてのクッキー、どっちが好き？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "焼きたてのパン",
+      "焼きたてのクッキー"
+    ]
+  },
+  {
+    "id": "c022",
+    "text": "甘いおやつ／しょっぱいおやつ、どっちが好き？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "甘いおやつ",
+      "しょっぱいおやつ"
+    ]
+  },
+  {
+    "id": "c023",
+    "text": "本屋さん／雑貨屋さん、どっちが好き？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "本屋さん",
+      "雑貨屋さん"
+    ]
+  },
+  {
+    "id": "c024",
+    "text": "ラーメン／カレー、どっちが好き？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "ラーメン",
+      "カレー"
+    ]
+  },
+  {
+    "id": "c025",
+    "text": "花束／鉢植え、どっちが好き？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "花束",
+      "鉢植え"
+    ]
+  },
+  {
+    "id": "c026",
+    "text": "朝の静けさ／夜の静けさ、どっちが好き？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "朝の静けさ",
+      "夜の静けさ"
+    ]
+  },
+  {
+    "id": "c027",
+    "text": "ピクニック／バーベキュー、どっちが好き？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "ピクニック",
+      "バーベキュー"
+    ]
+  },
+  {
+    "id": "c028",
+    "text": "漫画／小説、どっちが好き？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "漫画",
+      "小説"
+    ]
+  },
+  {
+    "id": "c029",
+    "text": "アイスクリーム／かき氷、どっちが好き？",
+    "mode": "choice",
+    "category": "daily",
+    "mood": "cozy",
+    "choices": [
+      "アイスクリーム",
+      "かき氷"
+    ]
+  },
+  {
+    "id": "c030",
+    "text": "美術館／科学館、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "cozy",
+    "choices": [
+      "美術館",
+      "科学館"
+    ]
+  },
+  {
+    "id": "c031",
+    "text": "温泉街／港町、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "cozy",
+    "choices": [
+      "温泉街",
+      "港町"
+    ]
+  },
+  {
+    "id": "c032",
+    "text": "一駅歩く／路面電車に乗る、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "cozy",
+    "choices": [
+      "一駅歩く",
+      "路面電車に乗る"
+    ]
+  },
+  {
+    "id": "c033",
+    "text": "陶芸体験／ガラス細工体験、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "cozy",
+    "choices": [
+      "陶芸体験",
+      "ガラス細工体験"
+    ]
+  },
+  {
+    "id": "c034",
+    "text": "屋台巡り／食べ放題、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "cozy",
+    "choices": [
+      "屋台巡り",
+      "食べ放題"
+    ]
+  },
+  {
+    "id": "c035",
+    "text": "古着屋巡り／フリーマーケット、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "cozy",
+    "choices": [
+      "古着屋巡り",
+      "フリーマーケット"
+    ]
+  },
+  {
+    "id": "c036",
+    "text": "サイクリング／ボート遊び、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "cozy",
+    "choices": [
+      "サイクリング",
+      "ボート遊び"
+    ]
+  },
+  {
+    "id": "c037",
+    "text": "謎解き／ボードゲーム、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "cozy",
+    "choices": [
+      "謎解き",
+      "ボードゲーム"
+    ]
+  },
+  {
+    "id": "c038",
+    "text": "野外ライブ／小さな演奏会、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "cozy",
+    "choices": [
+      "野外ライブ",
+      "小さな演奏会"
+    ]
+  },
+  {
+    "id": "c039",
+    "text": "観覧車／メリーゴーラウンド、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "sweet",
+    "choices": [
+      "観覧車",
+      "メリーゴーラウンド"
+    ]
+  },
+  {
+    "id": "c040",
+    "text": "浴衣で夏祭り／マフラーで初詣、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "sweet",
+    "choices": [
+      "浴衣で夏祭り",
+      "マフラーで初詣"
+    ]
+  },
+  {
+    "id": "c041",
+    "text": "ふたりで相合傘／屋根の下で雨宿り、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "sweet",
+    "choices": [
+      "ふたりで相合傘",
+      "屋根の下で雨宿り"
+    ]
+  },
+  {
+    "id": "c042",
+    "text": "夜景を見ながら手をつなぐ／夕暮れの浜辺で肩を寄せる、どっちが好き？",
+    "mode": "choice",
+    "category": "date",
+    "mood": "thrill",
+    "choices": [
+      "夜景を見ながら手をつなぐ",
+      "夕暮れの浜辺で肩を寄せる"
+    ]
+  },
+  {
+    "id": "c043",
+    "text": "手書きの手紙／声のメッセージ、どっちが好き？",
+    "mode": "choice",
+    "category": "love",
+    "mood": "sweet",
+    "choices": [
+      "手書きの手紙",
+      "声のメッセージ"
+    ]
+  },
+  {
+    "id": "c044",
+    "text": "おはようの一言／おやすみの一言、どっちが好き？",
+    "mode": "choice",
+    "category": "love",
+    "mood": "sweet",
+    "choices": [
+      "おはようの一言",
+      "おやすみの一言"
+    ]
+  },
+  {
+    "id": "c045",
+    "text": "おそろいの小物／色違いの服、どっちが好き？",
+    "mode": "choice",
+    "category": "love",
+    "mood": "sweet",
+    "choices": [
+      "おそろいの小物",
+      "色違いの服"
+    ]
+  },
+  {
+    "id": "c046",
+    "text": "好きな曲を贈る／好きな本を贈る、どっちが好き？",
+    "mode": "choice",
+    "category": "love",
+    "mood": "sweet",
+    "choices": [
+      "好きな曲を贈る",
+      "好きな本を贈る"
+    ]
+  },
+  {
+    "id": "c047",
+    "text": "名前で呼ばれる／あだ名で呼ばれる、どっちが好き？",
+    "mode": "choice",
+    "category": "love",
+    "mood": "thrill",
+    "choices": [
+      "名前で呼ばれる",
+      "あだ名で呼ばれる"
+    ]
+  },
+  {
+    "id": "c048",
+    "text": "ふいに褒められる／目を見て褒められる、どっちが好き？",
+    "mode": "choice",
+    "category": "love",
+    "mood": "thrill",
+    "choices": [
+      "ふいに褒められる",
+      "目を見て褒められる"
+    ]
+  },
+  {
+    "id": "c049",
+    "text": "温かい飲み物をいれてもらう／毛布をかけてもらう、どっちが好き？",
+    "mode": "choice",
+    "category": "comfort",
+    "mood": "cozy",
+    "choices": [
+      "温かい飲み物をいれてもらう",
+      "毛布をかけてもらう"
+    ]
+  },
+  {
+    "id": "c050",
+    "text": "頭をなでてもらう／背中をぽんぽんしてもらう、どっちが好き？",
+    "mode": "choice",
+    "category": "comfort",
+    "mood": "sweet",
+    "choices": [
+      "頭をなでてもらう",
+      "背中をぽんぽんしてもらう"
+    ]
+  },
+  {
+    "id": "c051",
+    "text": "相談に乗ってもらう／黙ってそばにいてもらう、どっちが好き？",
+    "mode": "choice",
+    "category": "comfort",
+    "mood": "sweet",
+    "choices": [
+      "相談に乗ってもらう",
+      "黙ってそばにいてもらう"
+    ]
+  },
+  {
+    "id": "c052",
+    "text": "肩にもたれる／腕を組む、どっちが好き？",
+    "mode": "choice",
+    "category": "comfort",
+    "mood": "thrill",
+    "choices": [
+      "肩にもたれる",
+      "腕を組む"
+    ]
+  },
+  {
+    "id": "c053",
+    "text": "ぎゅっと短いハグ／ゆっくり長いハグ、どっちが好き？",
+    "mode": "choice",
+    "category": "comfort",
+    "mood": "thrill",
+    "choices": [
+      "ぎゅっと短いハグ",
+      "ゆっくり長いハグ"
+    ]
+  },
+  {
+    "id": "c054",
+    "text": "思い出を写真で残す／日記で残す、どっちが好き？",
+    "mode": "choice",
+    "category": "memories",
+    "mood": "sweet",
+    "choices": [
+      "思い出を写真で残す",
+      "日記で残す"
+    ]
+  },
+  {
+    "id": "c055",
+    "text": "初デートの再現／初めての場所でデート、どっちが好き？",
+    "mode": "choice",
+    "category": "memories",
+    "mood": "sweet",
+    "choices": [
+      "初デートの再現",
+      "初めての場所でデート"
+    ]
+  },
+  {
+    "id": "c056",
+    "text": "初めて会ったとき、印象に残るのはどっち？",
+    "mode": "choice",
+    "category": "first",
+    "mood": "sweet",
+    "choices": [
+      "声",
+      "表情"
+    ]
+  },
+  {
+    "id": "c057",
+    "text": "ふと目が合う瞬間／ふと手が触れる瞬間、どっちが好き？",
+    "mode": "choice",
+    "category": "moment",
+    "mood": "thrill",
+    "choices": [
+      "ふと目が合う瞬間",
+      "ふと手が触れる瞬間"
+    ]
+  },
+  {
+    "id": "c058",
+    "text": "待ち合わせで駆け寄る／待ち合わせで駆け寄ってもらう、どっちが好き？",
+    "mode": "choice",
+    "category": "moment",
+    "mood": "thrill",
+    "choices": [
+      "待ち合わせで駆け寄る",
+      "待ち合わせで駆け寄ってもらう"
+    ]
+  },
+  {
+    "id": "c059",
+    "text": "ひとつをじっくり／いろいろ少しずつ、どっちが好き？",
+    "mode": "choice",
+    "category": "beliefs",
+    "mood": "cozy",
+    "choices": [
+      "ひとつをじっくり",
+      "いろいろ少しずつ"
+    ]
+  },
+  {
+    "id": "c060",
+    "text": "自分へのご褒美に選ぶなら？",
+    "mode": "choice",
+    "category": "beliefs",
+    "mood": "cozy",
+    "choices": [
+      "欲しかったもの",
+      "新しい体験"
+    ]
+  },
+  {
+    "id": "c061",
+    "text": "今すぐ試す／調べてから試す、どっちが好き？",
+    "mode": "choice",
+    "category": "beliefs",
+    "mood": "cozy",
+    "choices": [
+      "今すぐ試す",
+      "調べてから試す"
+    ]
+  },
+  {
+    "id": "c062",
+    "text": "電車で遠出／船で島巡り、どっちが好き？",
+    "mode": "choice",
+    "category": "future",
+    "mood": "cozy",
+    "choices": [
+      "電車で遠出",
+      "船で島巡り"
+    ]
+  },
+  {
+    "id": "c063",
+    "text": "牧場でアイス／果樹園で果物狩り、どっちが好き？",
+    "mode": "choice",
+    "category": "future",
+    "mood": "cozy",
+    "choices": [
+      "牧場でアイス",
+      "果樹園で果物狩り"
+    ]
+  },
+  {
+    "id": "c064",
+    "text": "キャンプ／グランピング、どっちが好き？",
+    "mode": "choice",
+    "category": "future",
+    "mood": "cozy",
+    "choices": [
+      "キャンプ",
+      "グランピング"
+    ]
+  },
+  {
+    "id": "c065",
+    "text": "ふたりでダンス／ふたりで楽器、どっちが好き？",
+    "mode": "choice",
+    "category": "future",
+    "mood": "cozy",
+    "choices": [
+      "ふたりでダンス",
+      "ふたりで楽器"
+    ]
+  },
+  {
+    "id": "c066",
+    "text": "おそろいのマグ作り／お互いの似顔絵を描く、どっちが好き？",
+    "mode": "choice",
+    "category": "future",
+    "mood": "sweet",
+    "choices": [
+      "おそろいのマグ作り",
+      "お互いの似顔絵を描く"
+    ]
+  },
+  {
+    "id": "c067",
+    "text": "好きと耳元で聞く／好きと手紙で読む、どっちが好き？",
+    "mode": "choice",
+    "category": "shy",
+    "mood": "thrill",
+    "choices": [
+      "好きと耳元で聞く",
+      "好きと手紙で読む"
+    ]
+  },
+  {
+    "id": "c068",
+    "text": "照れながら微笑む顔／無邪気に笑う顔、どっちが好き？",
+    "mode": "choice",
+    "category": "shy",
+    "mood": "thrill",
+    "choices": [
+      "照れながら微笑む顔",
+      "無邪気に笑う顔"
+    ]
+  },
+  {
+    "id": "m015",
+    "text": "子どもの頃に夢中になった遊びは？",
+    "mode": "memories",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "m016",
+    "text": "小さい頃の自分なら、今のふたりの何に驚きそう？",
+    "mode": "memories",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "m017",
+    "text": "大人になって好きになった食べ物は？",
+    "mode": "memories",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "m018",
+    "text": "初デートの日の天気や空の色を覚えている？",
+    "mode": "memories",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "m019",
+    "text": "ふたりで初めて食べたものは？",
+    "mode": "memories",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "m020",
+    "text": "最初の待ち合わせ場所で目に入ったものは？",
+    "mode": "memories",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "m021",
+    "text": "初デートの服を選ぶとき、どんなことを考えた？",
+    "mode": "memories",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "m022",
+    "text": "最初にふたりで行こうと話した場所は？",
+    "mode": "memories",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "m023",
+    "text": "デートで予定外に楽しかったことは？",
+    "mode": "memories",
+    "category": "date",
+    "mood": "sweet"
+  },
+  {
+    "id": "m024",
+    "text": "もう一度歩きたいふたりの帰り道はどこ？",
+    "mode": "memories",
+    "category": "date",
+    "mood": "sweet"
+  },
+  {
+    "id": "m025",
+    "text": "相手が選んでくれて嬉しかった場所は？",
+    "mode": "memories",
+    "category": "date",
+    "mood": "sweet"
+  },
+  {
+    "id": "m026",
+    "text": "さりげない気遣いが心に残った出来事は？",
+    "mode": "memories",
+    "category": "love",
+    "mood": "sweet"
+  },
+  {
+    "id": "m027",
+    "text": "自分の好みを覚えてくれていると気づいたのはいつ？",
+    "mode": "memories",
+    "category": "love",
+    "mood": "sweet"
+  },
+  {
+    "id": "m028",
+    "text": "相手からの応援が力になったのはどんなとき？",
+    "mode": "memories",
+    "category": "love",
+    "mood": "sweet"
+  },
+  {
+    "id": "m029",
+    "text": "初めて相手に頼ってみようと思ったのはどんなとき？",
+    "mode": "memories",
+    "category": "comfort",
+    "mood": "sweet"
+  },
+  {
+    "id": "m030",
+    "text": "ふたりでいると肩の力が抜けると気づいた場面は？",
+    "mode": "memories",
+    "category": "comfort",
+    "mood": "sweet"
+  },
+  {
+    "id": "m031",
+    "text": "出会った日はどんな季節だった？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "cozy"
+  },
+  {
+    "id": "m032",
+    "text": "ふたりで最初に盛り上がった話題は？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "cozy"
+  },
+  {
+    "id": "m033",
+    "text": "初めて知ったお互いの共通点は？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "cozy"
+  },
+  {
+    "id": "m034",
+    "text": "ふたりで撮った写真にどんな題名をつけたい？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "cozy"
+  },
+  {
+    "id": "m035",
+    "text": "相手に教わって試してみたものは？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "cozy"
+  },
+  {
+    "id": "m036",
+    "text": "出会った頃によく聴いていた曲は？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "cozy"
+  },
+  {
+    "id": "m037",
+    "text": "ふたりで見つけた面白い看板や景色は？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "cozy"
+  },
+  {
+    "id": "m038",
+    "text": "ふたりの間で生まれた小さな流行は？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "cozy"
+  },
+  {
+    "id": "m039",
+    "text": "初めてゆっくり話せたとき、どんな気持ちだった？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "sweet"
+  },
+  {
+    "id": "m040",
+    "text": "相手を思い浮かべてつい笑ってしまったことは？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "sweet"
+  },
+  {
+    "id": "m041",
+    "text": "会っていない日に相手を思い出したきっかけは？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "sweet"
+  },
+  {
+    "id": "m042",
+    "text": "もっと話していたいと思ったのはどんな話の途中だった？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "sweet"
+  },
+  {
+    "id": "m043",
+    "text": "連絡先を交換したあと、どんな気持ちだった？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "sweet"
+  },
+  {
+    "id": "m044",
+    "text": "最初にふたりきりになったとき、何を考えていた？",
+    "mode": "memories",
+    "category": "memories",
+    "mood": "thrill"
+  },
+  {
+    "id": "m045",
+    "text": "相手の声を初めて聞いたときの印象は？",
+    "mode": "memories",
+    "category": "first",
+    "mood": "cozy"
+  },
+  {
+    "id": "m046",
+    "text": "初めて会った場所にはどんな音がしていた？",
+    "mode": "memories",
+    "category": "first",
+    "mood": "cozy"
+  },
+  {
+    "id": "m047",
+    "text": "初めて交わした言葉は何だったと思う？",
+    "mode": "memories",
+    "category": "first",
+    "mood": "cozy"
+  },
+  {
+    "id": "m048",
+    "text": "出会った頃の相手を色にたとえるなら何色？",
+    "mode": "memories",
+    "category": "first",
+    "mood": "cozy"
+  },
+  {
+    "id": "m049",
+    "text": "相手の笑顔を初めて見たとき、何を思った？",
+    "mode": "memories",
+    "category": "first",
+    "mood": "sweet"
+  },
+  {
+    "id": "m050",
+    "text": "話してみて最初に印象が変わったのはどんなところ？",
+    "mode": "memories",
+    "category": "first",
+    "mood": "sweet"
+  },
+  {
+    "id": "m051",
+    "text": "初対面で相手に聞いてみたかったことは？",
+    "mode": "memories",
+    "category": "first",
+    "mood": "sweet"
+  },
+  {
+    "id": "m052",
+    "text": "出会ったとき、自分のどんなところを知ってほしいと思った？",
+    "mode": "memories",
+    "category": "first",
+    "mood": "thrill"
+  },
+  {
+    "id": "m053",
+    "text": "相手の名前を初めて呼んだときのことを覚えている？",
+    "mode": "memories",
+    "category": "moment",
+    "mood": "sweet"
+  },
+  {
+    "id": "m054",
+    "text": "誘いのメッセージを送る前に考えたことは？",
+    "mode": "memories",
+    "category": "moment",
+    "mood": "sweet"
+  },
+  {
+    "id": "m055",
+    "text": "相手から届いて思わず読み返したメッセージは？",
+    "mode": "memories",
+    "category": "moment",
+    "mood": "thrill"
+  },
+  {
+    "id": "m056",
+    "text": "初めてふたりの距離が近いと感じたのはいつ？",
+    "mode": "memories",
+    "category": "moment",
+    "mood": "thrill"
+  },
+  {
+    "id": "m057",
+    "text": "相手の前で照れ隠しをしたことはある？",
+    "mode": "memories",
+    "category": "moment",
+    "mood": "thrill"
+  },
+  {
+    "id": "m058",
+    "text": "ふたりの考え方が似ていると気づいたのはどんなとき？",
+    "mode": "memories",
+    "category": "beliefs",
+    "mood": "sweet"
+  },
+  {
+    "id": "m059",
+    "text": "相手の考えを聞いて見方が広がったことは？",
+    "mode": "memories",
+    "category": "beliefs",
+    "mood": "sweet"
+  },
+  {
+    "id": "m060",
+    "text": "付き合う前、会えるのが楽しみで準備したことは？",
+    "mode": "memories",
+    "category": "shy",
+    "mood": "thrill"
+  },
+  {
+    "id": "m061",
+    "text": "今なら言える、出会った頃のちょっと恥ずかしいエピソードは？",
+    "mode": "memories",
+    "category": "shy",
+    "mood": "thrill"
+  },
+  {
+    "id": "f014",
+    "text": "明日の朝ごはんをふたりで用意するなら何にする？",
+    "mode": "future",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "f015",
+    "text": "ふたりで育ててみたい植物は？",
+    "mode": "future",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "f016",
+    "text": "家で一緒に音楽を流すなら何を選ぶ？",
+    "mode": "future",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "f017",
+    "text": "次にふたりで買い物に行くなら何を探す？",
+    "mode": "future",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "f018",
+    "text": "一緒に模様替えをするならどこから始める？",
+    "mode": "future",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "f019",
+    "text": "一緒に過ごす日の、ちょっとぜいたくな朝の楽しみは？",
+    "mode": "future",
+    "category": "daily",
+    "mood": "cozy"
+  },
+  {
+    "id": "f020",
+    "text": "寝る前にふたりでできたら嬉しい習慣は？",
+    "mode": "future",
+    "category": "daily",
+    "mood": "sweet"
+  },
+  {
+    "id": "f021",
+    "text": "お互いのために用意してみたいお弁当のおかずは？",
+    "mode": "future",
+    "category": "daily",
+    "mood": "sweet"
+  },
+  {
+    "id": "f022",
+    "text": "予算千円でふたりで楽しむなら何をする？",
+    "mode": "future",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "f023",
+    "text": "秋のデートで見つけに行きたいものは？",
+    "mode": "future",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "f024",
+    "text": "雪が積もったら一緒に何を作る？",
+    "mode": "future",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "f025",
+    "text": "終点まで電車に乗ったらどんな場所に着いてほしい？",
+    "mode": "future",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "f026",
+    "text": "今度一緒に体験してみたいスポーツは？",
+    "mode": "future",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "f027",
+    "text": "ふたりでお祭りに行ったらどの屋台から回る？",
+    "mode": "future",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "f028",
+    "text": "夜の散歩のお供に何を持っていく？",
+    "mode": "future",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "f029",
+    "text": "今度水族館でゆっくり見たい生き物は？",
+    "mode": "future",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "f030",
+    "text": "ふたりでテーマを決めて写真を撮るなら何を撮る？",
+    "mode": "future",
+    "category": "date",
+    "mood": "cozy"
+  },
+  {
+    "id": "f031",
+    "text": "次の記念日を小さく祝うならどんなことをしたい？",
+    "mode": "future",
+    "category": "date",
+    "mood": "sweet"
+  },
+  {
+    "id": "f032",
+    "text": "いつかふたりで泊まるならどんな宿がいい？",
+    "mode": "future",
+    "category": "date",
+    "mood": "sweet"
+  },
+  {
+    "id": "f033",
+    "text": "特別な日の帰り道、どこに寄りたい？",
+    "mode": "future",
+    "category": "date",
+    "mood": "sweet"
+  },
+  {
+    "id": "f034",
+    "text": "映画の主人公になったつもりでデートするなら、どんな場面を過ごしたい？",
+    "mode": "future",
+    "category": "date",
+    "mood": "thrill"
+  },
+  {
+    "id": "f035",
+    "text": "忙しい週にふたりで交換できそうな小さな気遣いは？",
+    "mode": "future",
+    "category": "love",
+    "mood": "sweet"
+  },
+  {
+    "id": "f036",
+    "text": "相手に贈るプレイリストにどんなタイトルをつけたい？",
+    "mode": "future",
+    "category": "love",
+    "mood": "sweet"
+  },
+  {
+    "id": "f037",
+    "text": "今度お礼を伝えるならどんな方法を試したい？",
+    "mode": "future",
+    "category": "love",
+    "mood": "sweet"
+  },
+  {
+    "id": "f038",
+    "text": "相手に少し照れながら贈ってみたいものは？",
+    "mode": "future",
+    "category": "love",
+    "mood": "thrill"
+  },
+  {
+    "id": "f039",
+    "text": "素直に気持ちを伝える時間をつくるならいつがいい？",
+    "mode": "future",
+    "category": "love",
+    "mood": "thrill"
+  },
+  {
+    "id": "f040",
+    "text": "ふたりで自分たちを甘やかす日をつくるなら何をする？",
+    "mode": "future",
+    "category": "comfort",
+    "mood": "sweet"
+  },
+  {
+    "id": "f041",
+    "text": "今度相手に手伝ってもらえたら嬉しいことは？",
+    "mode": "future",
+    "category": "comfort",
+    "mood": "sweet"
+  },
+  {
+    "id": "f042",
+    "text": "ふたりのタイムカプセルに何を入れたい？",
+    "mode": "future",
+    "category": "memories",
+    "mood": "sweet"
+  },
+  {
+    "id": "f043",
+    "text": "ふたりのアルバムの表紙にしたいのはどんな写真？",
+    "mode": "future",
+    "category": "memories",
+    "mood": "sweet"
+  },
+  {
+    "id": "f044",
+    "text": "もし違う場所で出会い直せるなら、どこで会ってみたい？",
+    "mode": "future",
+    "category": "first",
+    "mood": "sweet"
+  },
+  {
+    "id": "f045",
+    "text": "次に手をつなぐならどんな道を歩きたい？",
+    "mode": "future",
+    "category": "moment",
+    "mood": "thrill"
+  },
+  {
+    "id": "f046",
+    "text": "今度ふたりでちょっと勇気を出して挑戦したいことは？",
+    "mode": "future",
+    "category": "moment",
+    "mood": "thrill"
+  },
+  {
+    "id": "f047",
+    "text": "これからも大切にしたい、自分らしい楽しみは？",
+    "mode": "future",
+    "category": "beliefs",
+    "mood": "cozy"
+  },
+  {
+    "id": "f048",
+    "text": "お互いの趣味を一日交換したら何を教えたい？",
+    "mode": "future",
+    "category": "beliefs",
+    "mood": "cozy"
+  },
+  {
+    "id": "f049",
+    "text": "休みが合わない週にどうやって気分転換したい？",
+    "mode": "future",
+    "category": "beliefs",
+    "mood": "cozy"
+  },
+  {
+    "id": "f050",
+    "text": "ふたりの間にひとつ、ゆるい恒例行事をつくるなら？",
+    "mode": "future",
+    "category": "beliefs",
+    "mood": "sweet"
+  },
+  {
+    "id": "f051",
+    "text": "お互いの新しい挑戦をどんなふうに応援したい？",
+    "mode": "future",
+    "category": "beliefs",
+    "mood": "sweet"
+  },
+  {
+    "id": "f052",
+    "text": "ふたりで一日だけ習い事をするなら？",
+    "mode": "future",
+    "category": "future",
+    "mood": "cozy"
+  },
+  {
+    "id": "f053",
+    "text": "旅先で選びたいお土産はどんなもの？",
+    "mode": "future",
+    "category": "future",
+    "mood": "cozy"
+  },
+  {
+    "id": "f054",
+    "text": "一緒に見に行きたい舞台やライブは？",
+    "mode": "future",
+    "category": "future",
+    "mood": "cozy"
+  },
+  {
+    "id": "f055",
+    "text": "ふたりでオリジナルのパフェを作るなら何をのせたい？",
+    "mode": "future",
+    "category": "future",
+    "mood": "cozy"
+  },
+  {
+    "id": "f056",
+    "text": "一緒に見学してみたい工場は？",
+    "mode": "future",
+    "category": "future",
+    "mood": "cozy"
+  },
+  {
+    "id": "f057",
+    "text": "今度、ふたりで図書館に行ったらどんな本を探す？",
+    "mode": "future",
+    "category": "future",
+    "mood": "cozy"
+  },
+  {
+    "id": "f058",
+    "text": "ふたりで一冊の本を作るなら何について書きたい？",
+    "mode": "future",
+    "category": "future",
+    "mood": "cozy"
+  },
+  {
+    "id": "f059",
+    "text": "ふたりで新しい祝日を作るなら何の日にする？",
+    "mode": "future",
+    "category": "future",
+    "mood": "cozy"
+  },
+  {
+    "id": "f060",
+    "text": "いつかふたりで見たい季節の花は？",
+    "mode": "future",
+    "category": "future",
+    "mood": "sweet"
+  },
+  {
+    "id": "f061",
+    "text": "何年か後にふたりで読み返せたら楽しいものは？",
+    "mode": "future",
+    "category": "future",
+    "mood": "sweet"
+  },
+  {
+    "id": "f062",
+    "text": "ふたりだけの秘密の合図を作るなら？",
+    "mode": "future",
+    "category": "shy",
+    "mood": "thrill"
+  },
+  {
+    "id": "f063",
+    "text": "次に会う日にこっそり楽しみにしていることは？",
+    "mode": "future",
+    "category": "shy",
+    "mood": "thrill"
+  }
+]

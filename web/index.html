@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ふたりを、もう少し知る時間。スマートフォン1台で楽しむ会話のゲーム。">
+  <meta name="theme-color" content="#FFF5EC">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="ふたりの時間。">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <title>ふたりの時間。</title>
+  <style>body{background:#fff5ec;color:#795c47}#loading{display:grid;place-items:center;align-content:center;height:95vh;font-family:sans-serif}</style>
+</head>
+<body>
+  <div id="loading"><img alt="" width="116" src="icons/Icon-192.png" style="border-radius:28%"><h2>ふたりの時間。</h2>ふたりを、もう少し知る時間。</div>
+  <script>
+    addEventListener('flutter-first-frame', () => document.getElementById('loading')?.remove());
+    // 端末内で短い音を作る。音声取得や録音は行わない。
+    let audio;
+    window.coupleFeedback = (sound, vibration) => {
+      if (vibration && navigator.vibrate) navigator.vibrate(12);
+      if (!sound || !window.AudioContext) return;
+      audio ??= new AudioContext();
+      if (audio.state === 'suspended') audio.resume();
+      const tone = audio.createOscillator(), gain = audio.createGain(), time = audio.currentTime;
+      tone.frequency.value = 660;
+      gain.gain.setValueAtTime(.055, time);
+      gain.gain.exponentialRampToValueAtTime(.0001, time+.12);
+      tone.connect(gain).connect(audio.destination);
+      tone.start(time);
+      tone.stop(time+.13);
+    };
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

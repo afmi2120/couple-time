@@ -1,0 +1,109 @@
+name: Couple Time
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      deploy_pages:
+        description: "既存の GitHub Pages に公開する（公開範囲を確認してから選択）"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+env:
+  FLUTTER_VERSION: '3.50.3'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@v2.23.0
+        with:
+          channel: stable
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+      - run: flutter pub get --enforce-lockfile
+      - run: dart format --output=none --set-exit-if-changed lib test integration_test test_driver
+      - run: flutter analyze
+      - run: flutter test
+
+  build:
+    needs: check
+    if: github.event_name != 'pull_request'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: android
+            os: ubuntu-latest
+            artifact: couple-time-android-apk
+            path: build/couple-time-development.apk
+          - platform: ios
+            os: macos-latest
+            artifact: couple-time-ios-build
+            path: build/ios/unsigned-app.zip
+          - platform: web
+            os: ubuntu-latest
+            artifact: couple-time-web-build
+            path: build/web/
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v6
+        if: matrix.platform == 'android'
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+      - uses: subosito/flutter-action@v2.23.0
+        with:
+          channel: stable
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+      - run: flutter pub get --enforce-lockfile
+      - name: Android 動作確認用（デバッグ鍵で署名）
+        if: matrix.platform == 'android'
+        run: |
+          flutter build apk --release
+          cp build/app/outputs/flutter-apk/app-release.apk build/couple-time-development.apk
+      - name: iOS コンパイル検証（署名なし）
+        if: matrix.platform == 'ios'
+        run: |
+          flutter build ios --release --no-codesign
+          ditto -c -k --keepParent build/ios/iphoneos/Runner.app build/ios/unsigned-app.zip
+      - name: Web（リポジトリ配下に対応）
+        if: matrix.platform == 'web'
+        run: |
+          repo="${GITHUB_REPOSITORY#*/}"
+          base="/$repo/"
+          if [[ "${repo,,}" == "${GITHUB_REPOSITORY_OWNER,,}.github.io" ]]; then base=/; fi
+          flutter build web --release --no-web-resources-cdn --base-href "$base"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.artifact }}
+          path: ${{ matrix.path }}
+          if-no-files-found: error
+          retention-days: 14
+      - uses: actions/upload-pages-artifact@v5
+        if: matrix.platform == 'web' && github.event_name == 'workflow_dispatch' && inputs.deploy_pages && github.ref_name == github.event.repository.default_branch
+        with:
+          path: build/web
+  pages:
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && inputs.deploy_pages && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    concurrency: couple-time-pages
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v5
